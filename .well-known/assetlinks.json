@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.nekoheist.game",
+    "sha256_cert_fingerprints": [
+      "98:BA:1D:81:FF:D7:0C:DD:CB:30:4A:AA:FD:B0:83:0E:43:42:1D:2D:18:4C:CF:02:BB:C0:54:82:B9:25:1A:CD"
+    ]
+  }
+}]
